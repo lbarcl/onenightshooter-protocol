@@ -1,0 +1,9 @@
+{
+  "name": "OneNightShooter.Protocol",
+  "rootNamespace": "OneNightShooter.Protocol",
+  "references": [
+    "RiptideNetworking"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
