@@ -1,11 +1,43 @@
 {
   "version": 4,
   "targets": {
-    "netstandard2.1": {}
+    "netstandard2.1": {
+      "RiptideNetworking.Riptide/2.2.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/RiptideNetworking.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/RiptideNetworking.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "RiptideNetworking.Riptide/2.2.1": {
+      "sha512": "hTswUBlFzxxmX5BjX3rlSr2pcCmsFfR7Q9iTZThdwnT1ZysVUjLJzpklHvXnGpkr3qypqv7JecYyFeXQ2U/LuQ==",
+      "type": "package",
+      "path": "riptidenetworking.riptide/2.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/netstandard2.0/RiptideNetworking.dll",
+        "lib/netstandard2.0/RiptideNetworking.xml",
+        "nuget-readme.md",
+        "package-icon.png",
+        "riptidenetworking.riptide.2.2.1.nupkg.sha512",
+        "riptidenetworking.riptide.nuspec"
+      ]
+    }
+  },
   "projectFileDependencyGroups": {
-    "netstandard2.1": []
+    "netstandard2.1": [
+      "RiptideNetworking.Riptide >= 2.2.1"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\ersoy\\.nuget\\packages\\": {}
@@ -51,6 +83,12 @@
       "netstandard2.1": {
         "framework": "netstandard2.1",
         "targetAlias": "netstandard2.1",
+        "dependencies": {
+          "RiptideNetworking.Riptide": {
+            "target": "Package",
+            "version": "[2.2.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OneNightShooter.Protocol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.1.0+49a03e8e08f958612809087805d1bf7e15960d1f")]
 [assembly: System.Reflection.AssemblyProductAttribute("OneNightShooter.Protocol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OneNightShooter.Protocol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.1.0.0")]

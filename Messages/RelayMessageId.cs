@@ -8,9 +8,9 @@
         AuthenticateRequest        = 3,
         AuthenticateResponse       = 4,
         DisconnectNotice           = 5,
-        ErrorResponse              = 6,
-        ReconnectRequest           = 7,
-        ReconnectResponse          = 8,
+        ErrorResponse              = 6, // Unimplamented
+        ReconnectRequest           = 7, // Unimplamented
+        ReconnectResponse          = 8, // Unimplamented
 
         // Room Management
         CreateRoomRequest          = 100,
