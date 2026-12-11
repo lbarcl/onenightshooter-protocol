@@ -17,14 +17,12 @@ namespace OneNightShooter.Protocol.Messages
     public struct HandshakeResponse
     {
         public StatusCodes StatusCode;
-        public string Message;
     }
 
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
     public struct AuthenticationRequest
     {
-        public Guid UserId;
-        public string AuthenticationToken;
+        // TO:DO
     }
     
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
