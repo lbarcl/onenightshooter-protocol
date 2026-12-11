@@ -511,3 +511,14 @@ fabric.properties
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+
+# Unity diagnostics and local recordings
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Cc]rashReports/
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini

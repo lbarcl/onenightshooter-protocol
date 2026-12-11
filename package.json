@@ -4,5 +4,9 @@
   "displayName": "OneNightShooter Protocol",
   "description": "Shared protocol for OneNightShooter.",
   "unity": "6000.3",
-  "dependencies": {}
+  "dependencies": {},
+  "author": {
+    "name": "Barçın",
+    "url": "https://github.com/lbarcl"
+  }
 }
