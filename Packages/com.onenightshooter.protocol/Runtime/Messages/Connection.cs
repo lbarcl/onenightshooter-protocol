@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 namespace OneNightShooter.Protocol.Messages
 {
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
-    struct HandshakeRequest
+    public struct HandshakeRequest
     {
         public short VersionMajor;
         public short VersionMinor;
@@ -14,27 +14,27 @@ namespace OneNightShooter.Protocol.Messages
     }
 
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
-    struct HandshakeResponse
+    public struct HandshakeResponse
     {
         public StatusCodes StatusCode;
         public string Message;
     }
 
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
-    struct AuthenticationRequest
+    public struct AuthenticationRequest
     {
         public Guid UserId;
         public string AuthenticationToken;
     }
     
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
-    struct AuthenticationResponse 
+    public struct AuthenticationResponse 
     {
         public StatusCodes StatusCode;
     }
 
     [StructLayout(LayoutKind.Sequential, Pack = 1)]
-    struct DisconnectNotice
+    public struct DisconnectNotice
     {
         public Guid UserId;
     }
